@@ -1,8 +1,8 @@
 # Sistema de Gerenciamento de Doações 🎁
 
-Este sistema web foi desenvolvido sob medida para resolver um problema real de organização do *Projeto Cestar*, uma iniciativa beneficente que enfrentava dificuldades no controle e gerenciamento manual dos dados de suas arrecadações e doações. 
+Sistema web desenvolvido sob medida para resolver um problema real de organização do **Projeto Cestar**, uma iniciativa beneficente que controlava as arrecadações e doações de forma manual.
 
-O objetivo principal da aplicação é automatizar esse processo, oferecendo uma solução simples e eficiente para registrar quem doou, o que foi doado e quando a ação aconteceu, facilitando a gestão estratégica das ações sociais do projeto.
+O objetivo é automatizar esse processo com uma solução simples: registrar quem doou, o que foi doado e quando, facilitando a gestão das ações sociais do projeto.
 
 ---
 
@@ -18,28 +18,38 @@ Aqui você pode visualizar a interface do sistema (substitua os caminhos abaixo 
 
 ## 🚀 Funcionalidades
 
-* **Cadastro de Doações:** Registro de doadores, itens ou valores doados.
-* **Controle de Datas:** Organização cronológica para acompanhar o fluxo de arrecadações.
-* **Visualização Rápida:** Painel limpo e responsivo para consulta dos dados cadastrados.
+* **Cadastro de doadores e doações:** registro de quem doou e do que foi doado.
+* **Controle de datas:** organização cronológica para acompanhar o fluxo de arrecadações.
+* **Relatórios:** painel para consulta dos dados cadastrados.
+* **Visualização rápida:** interface limpa e responsiva.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-O projeto foi construído utilizando tecnologias web fundamentais, focando em leveza e performance:
-
-* **Front-end:** HTML5, CSS3 e JavaScript.
+* **Front-end:** HTML5, CSS3 e JavaScript
 * **Back-end:** PHP
-* **Banco de Dados:** MySQL
+* **Banco de dados:** MySQL
 
 ---
 
-## 📦 Como Executar o Projeto Localmente
+## 📦 Como Executar Localmente
 
 ### Pré-requisitos
-Para rodar o projeto em sua máquina, você precisará de um ambiente de servidor local que suporte PHP e MySQL (como **XAMPP**, **WampServer** ou **Laragon**).
+Um servidor local com PHP e MySQL, como **XAMPP**, **WampServer** ou **Laragon**.
 
-### Passo a Passo
-1. Clone este repositório:
+### Passo a passo
+1. Clone o repositório dentro da pasta do servidor (`htdocs` no XAMPP):
    ```bash
-   git clone [https://github.com/Devwillsantos/donation-manager.git](https://github.com/Devwillsantos/donation-manager.git)
+   git clone https://github.com/Devwillsantos/donation-manager.git
+   ```
+2. Inicie o Apache e o MySQL.
+3. No phpMyAdmin, crie um banco de dados chamado `doacoes`.
+4. Se o seu MySQL tiver senha, ajuste o arquivo `conexao.php`.
+5. Abra `http://localhost/donation-manager` no navegador.
+
+---
+
+## 👤 Autor
+
+William Cezar dos Santos — [LinkedIn](https://www.linkedin.com/in/williamcsantos)
